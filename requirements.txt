@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+requests
+streamlit
+pinecone-client
+sentence-transformers
